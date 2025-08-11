@@ -1,0 +1,177 @@
+X1 - Net profit/total assets
+X2 - Total liabilities/total assets
+X3 - Working capital/total assets
+X4 - Current assets/short-term liabilities
+X5 - Retained earnings/total assets
+X6 - Gross profit/total assets
+X7 - Book value of equity/total liabilities
+X8 - Net sales revenue/total assets
+X9 - Equity/total assets
+X10 - (Gross profit + financial expenses)/total assets
+X11 - Gross profit/short-term liabilities
+X12 - (Gross profit + depreciation)/sales revenues
+X13 - EBIT/total operating costs
+X14 - (Gross profit + depreciation)/total liabilities
+X15 - Total assets/total liabilities
+X16 - EBIT/total liabilities
+X17 - Gross profit/sales revenues
+X18 - EBIT/total assets
+X19 - Net profit/sales revenues
+X20 - (Equity-share capital)/total assets
+X21 - (Net profit + depreciation)/total liabilities
+X22 - EBIT/financial expenses
+X23 - Working capital/fixed assets
+X24 - Logarithm of total assets
+X25 - (Total liabilities-cash)/sales revenues
+X26 - EBIT/equity
+X27 - Operating expenses/short-term liabilities
+X28 - Operating expenses/total liabilities
+X29 - Profit on sales/total assets
+X30 - Total operating revenue/total assets
+X31 - (Current assets-inventories)/long-term liabilities
+X32 - Constant capital/total assets
+X33 - Profit on sales/sales revenues
+X34 - (Current assets-inventory-receivables)/short-term liabilities
+X35 - EBIT/sales revenues
+X36 - Net profit/inventory
+X37 - (Current assets-inventory)/short-term liabilities
+X38 - EBITDA */total assets
+X39 - EBITDA */sales revenues
+X40 - Current assets/total liabilities
+X41 - Short-term liabilities/total assets
+X42 - Equity/fixed assets
+X43 - Constant capital/fixed assets
+X44 - Working capital
+X45 - Net profit/equity
+X46 - Long-term liabilities/equity
+X47 - Sales revenues/inventory
+X48 - Sales revenues/receivables
+X49 - Sales revenues/short-term liabilities
+X50 - Sales/fixed assets
+X51 - (Current assets-inventory-short-term liabilities)/(total operating revenues-profit before income tax-depreciation)
+X52 - Net profit/net cash flow from (used in) operating activities
+X53 - Depreciation/net cash flow from (used in) operating activities
+X54 - Net cash flow from (used in) operating activities/total assets
+X55 - Net cash flow from (used in) operating activities/income
+X56 - Net cash flow from (used in) operating activities/total liabilities
+X57 - Net cash flow from (used in) operating activities/long-term liabilities
+X58 - Net cash flow from (used in) operating activities/short-term liabilities
+X59 - Net cash flow
+X60 - Net cash flow from (used in) operating activities/current assets
+X61 - Net cash flow from (used in) operating activities/EBIT
+X62 - Net profit per share
+X63 - Income/outstanding shares
+X64 - Price per share/net profit per share
+X65 - Yearly dividend/price per share
+X66 - Market capitalization/book value
+X67 - Market capitalization/gross profit 
+X68 - Market capitalization/EBITDA
+X69 - Market capitalization to EBIT
+X70 - Market capitalization to total assets 
+X71 - Market capitalization/capital employed 
+X72 - Sales revenues (n)/sales revenues (n−1)
+X73 - Total sales revenue (n)/total sales revenues (n−1)
+X74 - Total assets (n)/total assets (n−1)
+X75 - Current assets (n)/current assets (n−1)
+X76 - EBIT (n)/EBIT (n−1)
+X77 - Net profit (n)/net profit (n−1)
+X78 - Inventory (n)/inventory (n−1)
+X79 - Receivables (n)/receivables (n−1)
+X80 - short-term liabilities (n)/short-term liabilities (n−1)
+X81 - Net cash flow from (used in) operating activities (n)/Net cash flow from (used in) operating activities (n−1)
+X82 - Net cash flow(n)/net cash flow (n−1)no
+S -	sectors
+
+Class Labels:
+    1. Transportation and warehousing; 
+    2. Wholesale trade; 
+    3. Manufacturing; 
+    4. Retail trade; 
+    5. Energy; 
+    6. Construction
+
+
+---------------------------------------------
+X1 - Чистий прибуток/загальні активи
+X2 - Загальні зобов'язання/загальні активи
+X3 - Оборотний капітал/загальні активи
+X4 - Оборотні активи/короткострокові зобов'язання
+X5 - Нерозподілений прибуток/загальні активи
+X6 - Валовий прибуток/загальні активи
+X7 - Балансова вартість власного капіталу/загальні зобов'язання
+X8 - Чистий дохід від реалізації/загальні активи
+X9 - Власний капітал/загальні активи
+X10 - (Валовий прибуток + фінансові витрати)/загальні активи
+X11 - Валовий прибуток/короткострокові зобов'язання
+X12 - (Валовий прибуток + амортизація)/виручка від реалізації
+X13 - EBIT/загальні операційні витрати
+X14 - (Валовий прибуток + амортизація)/загальні зобов'язання
+X15 - Загальні активи/загальні зобов'язання
+X16 - EBIT/загальні зобов'язання
+X17 - Валовий прибуток/виручка від реалізації
+X18 - EBIT/загальні активи
+X19 - Чистий прибуток/виручка від реалізації
+X20 - (Власний капітал)/загальні активи
+X21 - (Чистий прибуток + амортизація)/загальні зобов'язання
+X22 - EBIT/фінансові витрати
+X23 - Оборотний капітал/основні засоби
+X24 - Логарифм загальних активів
+X25 - (Загальні зобов'язання-грошові кошти)/виручка від реалізації
+X26 - EBIT/власний капітал
+X27 - Операційні витрати/короткострокові зобов'язання
+X28 - Операційні витрати/загальні зобов'язання
+X29 - Прибуток від реалізації/загальні засоби
+X30 - Загальна операційна виручка/загальні активи
+X31 - (Оборотні активи-запаси)/довгострокові зобов'язання
+X32 - Постійний капітал/загальні активи
+X33 - Прибуток від реалізації/виручка від реалізації
+X34 - (Оборотні активи-запаси-дебіторська заборгованість)/короткострокові зобов'язання
+X35 - EBIT/виручка від реалізації
+X36 - Чистий прибуток/запаси
+X37 - (Оборотні активи-запаси)/короткострокові зобов'язання
+X38 - EBITDA*/загальні активи
+X39 - EBITDA*/виручка від реалізації
+X40 - Оборотні активи/загальні зобов'язання
+X41 - Короткострокові зобов'язання/загальні активи
+X42 - Власний капітал/основні засоби
+X43 - Постійний капітал/основні засоби
+X44 - Оборотний капітал
+X45 - Чистий прибуток/власний капітал
+X46 - Довгострокові зобов'язання/власний капітал
+X47 - Виручка від реалізації/запаси
+X48 - Виручка від реалізації/дебіторська заборгованість
+X49 - Виручка від реалізації/короткострокові зобов'язання
+X50 - Виручка від реалізації/загальні засоби
+X51 - (Оборотні засоби- короткострокові зобов'язання)/(загальна виручка від операційної діяльності-прибуток до оподаткування-амортизація)
+X52 - Чистий прибуток/чистий рух грошових коштів від операційної діяльності
+X53 - Амортизація/чистий рух грошових коштів від операційної діяльності
+X54 - Чистий рух грошових коштів від операційної діяльності/усього активів
+X55 - Чистий рух грошових коштів від операційної діяльності/прибуток
+X56 - Чистий рух грошових коштів від операційної діяльності/дохід Чистий рух грошових коштів від операційної діяльності/загальні зобов'язання
+X57 - Чистий рух грошових коштів від операційної діяльності/довгострокові зобов'язання
+X58 - Чистий рух грошових коштів від операційної діяльності/короткострокові зобов'язання
+X59 - Чистий рух грошових коштів
+X60 - Чистий рух грошових коштів від операційної діяльності/оборотні активи
+X61 - Чистий рух грошових коштів від операційної діяльності/EBIT
+X62 - Чистий прибуток на акцію
+X63 - Прибуток/облігації в обігу
+X64 - Ціна акції/чистий прибуток на акцію
+X65 - Річні дивіденди/ціна акції
+X66 - Ринкова капіталізація/балансова вартість
+X67 - Ринкова капіталізація/валовий прибуток 
+X68 - Ринкова капіталізація/EBITDA
+X69 - Ринкова капіталізація до EBIT
+X70 - Ринкова капіталізація до загальних активів
+X71 - Ринкова капіталізація/залучений капітал 
+X72 - Виручка від реалізації (n)/виручка від реалізації (n-1)
+X73 - Загальна виручка від реалізації (n)/загальна виручка від реалізації (n-1)
+X74 - Загальні активи (n)/загальні активи (n-1)
+X75 - Оборотні активи (n)/оборотні активи (n-1)
+X76 - EBIT (n)/EBIT (n-1)
+X77 - Чистий прибуток (n)/чистий прибуток (n-1)
+X78 Запаси (n)/запаси (n-1)
+X79 - Дебіторська заборгованість (n)/дебіторська заборгованість (n-1)
+X80 - Короткострокові зобов'язання (n)/короткострокові зобов'язання (n-1)
+X81 - Чистий рух грошових коштів від операційної діяльності (n)/чистий рух грошових коштів від операційної діяльності (n-1)
+X82 - Чистий грошовий потік (n)/чистий грошовий потік (n-1)no
+S - сектори
